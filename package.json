@@ -1,0 +1,20 @@
+{
+  "name": "online-book-store",
+  "version": "1.0.0",
+  "description": "A beginner-friendly online book cart project built with HTML, CSS, JavaScript, Node.js, Express, and MySQL.",
+  "private": true,
+  "scripts": {
+    "start": "npm start --prefix server",
+    "server": "npm run dev --prefix server",
+    "check": "npm run check --prefix server"
+  },
+  "keywords": [
+    "book-cart",
+    "bookstore",
+    "javascript",
+    "express",
+    "mysql"
+  ],
+  "author": "",
+  "license": "ISC"
+}

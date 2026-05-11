@@ -1,0 +1,109 @@
+/* Global */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f5f6fa;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Page container */
+.container {
+  width: 100%;
+  max-width: 700px;
+}
+
+/* Headings */
+h1 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+/* Search */
+#search {
+  padding: 8px;
+  width: 250px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+}
+
+/* Card design (ALL pages) */
+#books div,
+#cartItems div,
+#orders div {
+  background: white;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s;
+}
+
+#books div:hover {
+  transform: scale(1.02);
+}
+
+/* Text */
+h3 {
+  margin: 0 0 5px 0;
+}
+
+p {
+  margin: 4px 0;
+}
+
+/* Buttons */
+button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+/* Remove button */
+button[onclick*="remove"] {
+  background-color: #e74c3c;
+}
+button[onclick*="remove"]:hover {
+  background-color: #c0392b;
+}
+
+/* Invoice button */
+button[onclick*="downloadInvoice"] {
+  background-color: #3498db;
+}
+button[onclick*="downloadInvoice"]:hover {
+  background-color: #2980b9;
+}
+
+/* Place Order button */
+button[onclick*="placeOrder"] {
+  width: 100%;
+  font-size: 16px;
+  padding: 10px;
+}
+
+/* Total */
+#total {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Divider */
+hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 10px 0;
+}
